@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+web/dist/
+
+# Data: raw files from the stores and the generated prices file are never committed
+data/raw/*
+!data/raw/.gitkeep
+web/public/data/prices.json
+
+# Private project notes and assistant instructions: kept on the owner's computer only
+docs/
+CLAUDE.md
+*.code-workspace
+.vscode/
+.cursor/
+
+# Local
+.DS_Store
+.env
+.env.*
+*.log

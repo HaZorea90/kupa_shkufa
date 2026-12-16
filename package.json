@@ -1,0 +1,17 @@
+{
+  "name": "kupa-shkufa",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Kupa Shkufa: what a shopping cart costs in each store in Kibbutz HaZorea. Run these commands from the project root.",
+  "scripts": {
+    "setup": "python3.12 -m venv .venv && .venv/bin/python -m pip install --upgrade pip && .venv/bin/python -m pip install -e \"pipeline[dev]\" && npm --prefix web install",
+    "prices": ".venv/bin/kupa-pipeline run",
+    "prices:fetch": ".venv/bin/kupa-pipeline fetch",
+    "prices:build": ".venv/bin/kupa-pipeline build",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "preview": "npm --prefix web run build && npm --prefix web run preview",
+    "test": ".venv/bin/python -m pytest pipeline && npm --prefix web test",
+    "lint": ".venv/bin/ruff check pipeline && npm --prefix web run typecheck"
+  }
+}
